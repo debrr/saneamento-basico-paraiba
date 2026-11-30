@@ -34,24 +34,24 @@ https://github.com/user-attachments/assets/9ea81b40-a71a-4762-abf9-3db4fb08c560
 
 ## Principais Achados
 
-### 1. Estagnação histórica e déficit estrutural
-- **Abastecimento de água:** 74,8% de cobertura estadual está 10,2 p.p. abaixo da média nacional (85%). Após avançar de 31% para 74% de da população atendida até 2010, houve estagnação do serviço na década seguinte.
-- **Esgotamento sanitário:** apenas 39% de cobertura (1,54 milhão de atendidos; déficit de 2,43 milhões de habitantes), 17,1 p.p. abaixo da média nacional (56%). Depois de saltar de 19% (2010) para 37% (2015), o crescimento praticamente parou.
-- **Assimetria entre serviços:** existe uma distância de quase 36 pontos percentuais entre o acesso à água e à coleta de esgoto no estado.
+### 1. O saneamento avançou, mas perdeu fôlego
+A Paraíba ainda está atrás da média nacional tanto em água quanto em esgoto, e o ritmo de expansão praticamente parou na última década.
+* **Água:** após um salto expressivo até 2010, a cobertura estagnou em torno de 75% da população.
+* **Esgoto:** é o maior gargalo do estado. Mais de **2,4 milhões de paraibanos** não têm acesso à coleta — um serviço que parou de crescer desde 2015 e está muito atrás da rede de água.
 
-### 2. Concentração regional e desigualdade mascarada pela média
-- **Mata Paraibana:** apresenta a maior cobertura populacional do estado tanto em água (85,9%) quanto em esgoto (51,4%), mas o agregado é puxado pela capital. Em água, 34,5% dos municípios com dados (10 de 29) estão em faixa crítica ou muito crítica.
-- **Borborema (efeito de peso populacional):** em esgoto, lidera o estado em quantidade de municípios acima da média nacional (13 de 22 com dados, ou 59,1%), mas atende apenas 30,8% da população regional. O contraste evidencia que pequenos municípios atingem bons índices na sede urbana, enquanto os mais populosos puxam a cobertura agregada para baixo.
-- **Sertão:** maior região em número de municípios (83), concentra em termos absolutos tanto os destaques positivos quanto os críticos em água (13 acima da média nacional e 19 críticos/muito críticos) e apresenta a menor cobertura populacional de esgoto do estado.
+### 2. A média regional esconde realidades opostas
+Olhar apenas para os números agregados de cada mesorregião mascara desigualdades profundas:
+* **Mata Paraibana:** lidera os índices do estado puxada pela capital, mas cerca de um terço dos seus municípios ainda vive em situação crítica no abastecimento de água.
+* **Borborema:** concentra o maior número de cidades com bons índices de esgoto, porém são municípios pequenos. As cidades mais populosas puxam a cobertura real da região para baixo.
+* **Sertão:** por ser a região com mais municípios, reúne tanto casos de sucesso quanto graves déficits em água, além de apresentar o pior cenário de esgoto do estado.
 
-### 3. Apagão de dados como achado analítico
-- A ausência de informações no SNIS atinge 22 municípios em água (9,9%) e salta para 144 municípios em esgotamento sanitário (64,6% do estado).
-- Entre os municípios com registro em esgoto, mais da metade (43 de 78) encontra-se em situação crítica ou muito crítica. A própria lacuna de reporte indica fragilidade na gestão local e sugere que o déficit real pode ser ainda maior.
+### 3. A falta de dados também é um diagnóstico
+Quase **65% dos municípios paraibanos não informam dados de esgoto** ao SNIS (e cerca de 10% não reportam dados de água). Entre os que registram informações de esgoto, mais da metade está em situação crítica. Na prática, esse "apagão" expõe fragilidade na gestão local e indica que o déficit real do estado tende a ser ainda maior do que o registrado.
 
-### 4. Priorização territorial
-O cruzamento entre mapa coroplético, histórico por década e ranking de vulnerabilidade evidencia duas frentes distintas de atenção:
-- **Alto impacto populacional:** municípios populosos próximos a grandes centros com baixíssima coleta de esgoto (ex.: Santa Rita com 4% e Queimadas com 2%);
-- **Vulnerabilidade crônica no interior:** municípios em faixa crítica de forma persistente desde os anos 2000 (ex.: Barra de Santana com 7% em água e Conceição com 0% em esgoto).
+### 4. Duas frentes claras para priorização
+Cruzar a evolução histórica com a distribuição geográfica revela que o problema exige estratégias diferentes para dois perfis de município:
+* **Alto impacto populacional:** cidades populosas próximas a grandes centros com coleta de esgoto quase inexistente (como *Santa Rita* e *Queimadas*). Investir aqui gera retorno imediato para milhares de pessoas.
+* **Vulnerabilidade crônica:** municípios do interior que permanecem em situação crítica desde os anos 2000 (como *Barra de Santana* em água e *Conceição* em esgoto), exigindo ações estruturais de longo prazo.
 
 ---
 
